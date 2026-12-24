@@ -175,12 +175,29 @@ const bigProjects = {
     {
       projectName: "AI 前沿：AI 资讯智能采集与车联模型评测平台",
       projectDesc:
-        "个人主导，2026.08 – 至今。车联模型评测榜：对齐 Epoch AI 在 GPQA Diamond 上的公开评测流程，实测 36 个模型，其中 26 个与官方基线对比，从得分、速度、可用性多维度给出选型建议。资讯采集流水线：12 阶段可观测采集编排器，设计 9 方向证据评分体系。质量与工程化：发布门禁重构为纯函数，补充 100+ 单元测试，接入 36 个信源，搭建 staging / production 双环境 CI/CD。技术栈：NestJS、React、TypeScript、PostgreSQL、Drizzle、Jest、GitHub Actions、LLM API。"
+        "个人主导，2026.08 – 至今。车联模型评测榜：对齐 Epoch AI 在 GPQA Diamond 上的公开评测流程，实测 36 个模型，其中 26 个与官方基线对比，从得分、速度、可用性多维度给出选型建议。资讯采集流水线：12 阶段可观测采集编排器，设计 9 方向证据评分体系。质量与工程化：发布门禁重构为纯函数，补充 100+ 单元测试，接入 36 个信源，搭建 staging / production 双环境 CI/CD。技术栈：NestJS、React、TypeScript、PostgreSQL、Drizzle、Jest、GitHub Actions、LLM API。",
+      footerLink: [
+        {
+          name: "访问网站",
+          url: "https://ai-frontier.auto-link.com.cn/"
+        }
+      ]
     },
     {
       projectName: "SkillPack：企业 Agent Skill 注册与分发平台",
       projectDesc:
         "核心开发者，2026.04。独立负责 Skill 静默升级：用到 Skill 时才检查版本并自动升级，检测到本地修改时跳过、不覆盖，升级记录可追溯回滚。实现 Claude Code / Cursor 客户端自举与按客户端过滤搜索，兼容 ClawHub 生态；修复 P0 级 SQL 注入、FTS 注入和 HTTPS 降级重定向问题。技术栈：Python、FastAPI、SQLite（FTS5）、Docker Compose、Nginx、pytest。"
+    },
+    {
+      projectName: "FakeGps：免 root 的 Android 模拟定位工具",
+      projectDesc:
+        "个人项目。基于 Android 公开的测试定位接口接管系统 gps 和 network 定位来源，支持地图选点、坐标输入、路线模拟与悬浮摇杆，带品牌设置引导和诊断日志导出；包含 JVM 单元测试和设备回归测试。技术栈：Kotlin、Android SDK。",
+      footerLink: [
+        {
+          name: "GitHub",
+          url: "https://github.com/yanqing7914/FakeGps"
+        }
+      ]
     }
   ],
   display: true // Set false to hide this section, defaults to true
