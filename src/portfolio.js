@@ -23,7 +23,7 @@ const greeting = {
   username: "龚晨昊",
   title: "你好，我是龚晨昊",
   subTitle:
-    "江南大学人工智能硕士在读，求职方向：Agent 工程师 / AI 平台工程师 / AI Infra 工程师。有大模型网关与 Agent 平台的生产环境实习经验，做事重视验证和兜底，善于把运维经验沉淀成 Agent 可稳定执行的工具链。",
+    "江南大学人工智能硕士在读，求职方向：Agent / AI Infra 工程师。在车联天下参与企业级 AI Agent 平台 Her 的研发，负责多引擎运行时、K8s Operator 与 Agent 安全执行；个人主导公司内部 LLM 资讯与情报平台「AI 前沿」。",
   avatar: require("./assets/images/avatar.jpg"), // Greeting 区域右侧的个人照片
   resumeLink: "", // 简历 PDF 含手机号，脱敏版就绪前不显示下载按钮
   displayGreeting: true // Set false to hide this section, defaults to true
@@ -33,6 +33,7 @@ const greeting = {
 
 const socialMediaLinks = {
   github: "https://github.com/yanqing7914",
+  blog: "https://gongchenhao.cn",
   gmail: "1976455917@qq.com",
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -42,22 +43,19 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "技能特长",
-  subTitle: "AI AGENT 工程 · 大模型基础设施 · 云原生与 DEVOPS",
+  subTitle: "AGENT 工程 · LLM 应用 · 后端 · 云原生与工程化",
   skills: [
     emoji(
-      "⚡ AI Agent 工程：熟悉 Agent Skill 设计与工具调用、高风险操作的安全执行规范、AI 编码 Agent 发布门禁；熟练使用 Claude Code、Codex、Cursor，能搭建多 Agent 协作与 AI Code Review 流程"
+      "⚡ Agent 工程：Agent 运行时与多引擎融合、Skill 与工具调用设计、A2A / MCP、事件驱动的主动式 Agent、Agent 权限网关与安全执行；熟练使用 Claude Code、Codex、Cursor"
     ),
     emoji(
-      "⚡ 大模型基础设施：熟悉 LiteLLM 网关的路由、key 与预算管理、多上游接入；有网关灰度发布、回归测试、LLM 评测与选型经验"
+      "⚡ LLM 应用：LLM 内容流水线（多次评分、结构化抽取、向量召回 + 大模型判定）、模型选型与推理调优、调用幂等与预算熔断"
     ),
     emoji(
-      "⚡ 编程语言：熟练使用 Python、TypeScript、Shell、SQL；能读懂并修改 Go 代码"
+      "⚡ 后端与语言：Python、TypeScript、Go、SQL、Shell；FastAPI、Fastify；PostgreSQL、SQLite FTS5；基于 Git 的版本存储设计"
     ),
     emoji(
-      "⚡ 后端与数据：熟悉 NestJS、FastAPI、RESTful API 设计，PostgreSQL、SQLite；有 SQL 注入防护与接口鉴权加固实践"
-    ),
-    emoji(
-      "⚡ 云原生与 DevOps：熟悉 Kubernetes（CRD、RBAC、多集群运维）、k3s、Docker、Nginx、Linux、GitHub Actions；有多环境 CI/CD、灰度发布与回滚设计经验"
+      "⚡ 云原生与工程化：Kubernetes（Operator、CRD、RBAC、多集群）、Docker、Nginx、Prometheus；GitHub Actions 多环境 CI/CD、版本化发布与回滚、自动化回归"
     )
   ],
 
@@ -74,12 +72,16 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-js"
     },
     {
-      skillName: "Shell",
-      fontAwesomeClassname: "fas fa-terminal"
+      skillName: "Go",
+      fontAwesomeClassname: "fas fa-code"
     },
     {
       skillName: "SQL",
       fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "Shell",
+      fontAwesomeClassname: "fas fa-terminal"
     },
     {
       skillName: "Kubernetes",
@@ -90,20 +92,16 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-docker"
     },
     {
-      skillName: "Linux",
-      fontAwesomeClassname: "fab fa-linux"
+      skillName: "Nginx",
+      fontAwesomeClassname: "fas fa-server"
+    },
+    {
+      skillName: "Prometheus",
+      fontAwesomeClassname: "fas fa-chart-line"
     },
     {
       skillName: "GitHub Actions",
       fontAwesomeClassname: "fab fa-github"
-    },
-    {
-      skillName: "React",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "NestJS",
-      fontAwesomeClassname: "fab fa-node"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -119,7 +117,7 @@ const educationInfo = {
       logo: require("./assets/images/jiangnanLogo.png"),
       subHeader: "人工智能 硕士研究生",
       duration: "2025.09 – 2028.06",
-      desc: "研究方向：多模态图文一致性检测"
+      desc: "研究方向：多智能体协作高效模型"
     },
     {
       schoolName: "河南理工大学",
@@ -147,12 +145,12 @@ const workExperiences = {
       company: "车联天下",
       companylogo: require("./assets/images/chelianLogo.png"),
       date: "2026.03 – 至今",
-      desc: "负责公司 AI 基础设施的稳定性工程：统一大模型网关（600+ 月活用户、日均 20 万次请求）与企业数字员工平台（在多个 Kubernetes 集群上运行员工专属的飞书 AI 助手）。技术栈：Python、Shell、TypeScript、Kubernetes、Docker、LiteLLM、PostgreSQL、Nginx、GitHub Actions。",
+      desc: "Her：企业级 AI Agent 平台。为每位员工配一个接入飞书的专属 AI Agent，底层融合 OpenClaw 与 Hermes 两个开源引擎，由 Operator 托管 800+ 实例。",
       descBullets: [
-        "大模型网关灰度发布系统：网关接入 9 家上游、400+ 模型组，月 Token 消耗约 3,800 亿。设计并实现半自动灰度发布系统，流量按 1% → 5% → 10% → 50% → 100% 逐档放量，借鉴 Argo Rollouts 三态判定，无法判断时停在安全位置并生成带证据的决策卡交人决定；已完成 4 次网关大版本生产升级。",
-        "回归体系：8 条新旧版本并排对比的回归用例，以及覆盖鉴权、故障切换、计费对账的 9 个契约脚本；判定逻辑写成纯函数，用真实事故数据回放测试。",
-        "运维 Agent 工具链与安全执行：从零开发供 AI Agent 调用的跨集群运维工具集（11 个命令、8 个 Skill），建实例从多步手工操作收敛为一条命令；为高风险操作设计安全执行规范，已应用到 5 类运维 Skill，配套最小权限 RBAC 与 12 组契约测试。",
-        "AI 编码 Agent 发布门禁与持续部署：设计并迭代 5 个大版本的发布门禁，部署与回归证据绑定到具体候选版本和目标环境；搭建测试环境定时自动部署与磁盘治理，完成底层 Agent 引擎 OpenClaw 的大版本升级适配。"
+        "多引擎运行时：锁定上游官方镜像，118 个定制补丁按两个引擎源码补丁与 Runtime 胶水层三类统一管理，追上游无需 fork；一条命令热切换引擎，会话上下文跨引擎迁移，可回滚到上一个已验证版本。",
+        "主动式 Agent 与多 Agent 协作：飞书会议、妙记、日程事件经声明式规则触发动作，动作账本保证幂等与重试，Agent 无需等用户发言即可主动做事；Agent 间通过 A2A 协议互调，以 Agent Card 声明能力。",
+        "K8s 托管与性能：用 Go 开发 HerInstance Operator，支持自愈与 50 路并发健康检查，单轮检查从 250 分钟降到 10 秒；定位 Service 环境变量注入拖慢启动，Pod 启动从 12~14 分钟降到约 51 秒。",
+        "安全与研发体系：运维 Agent 的集群权限由代码级网关约束（资产白名单、kubectl 参数逐项校验、全量审计）；为 Codex / Claude Code 开发研发流程插件，证据绑定 commit SHA；新版本自动回归，大模型归因失败并推送飞书卡片。"
       ]
     }
   ]
@@ -173,9 +171,9 @@ const bigProjects = {
   subtitle: "个人主导与核心参与的项目",
   projects: [
     {
-      projectName: "AI 前沿：AI 资讯智能采集与车联模型评测平台",
+      projectName: "AI 前沿：企业级 LLM 资讯与情报平台",
       projectDesc:
-        "个人主导，2026.08 – 至今。车联模型评测榜：对齐 Epoch AI 在 GPQA Diamond 上的公开评测流程，实测 36 个模型，其中 26 个与官方基线对比，从得分、速度、可用性多维度给出选型建议。资讯采集流水线：12 阶段可观测采集编排器，设计 9 方向证据评分体系。质量与工程化：发布门禁重构为纯函数，补充 100+ 单元测试，接入 36 个信源，搭建 staging / production 双环境 CI/CD。技术栈：NestJS、React、TypeScript、PostgreSQL、Drizzle、Jest、GitHub Actions、LLM API。",
+        "个人主导，2026.08 – 至今。公司内部 AI 信息平台，大模型筛选、写作和事件归组，生成精选、热点与日/周/月报，经网页、RSS、MCP 服务人和 Agent。架构：采集 → 预筛 → 双评分 → 结构化与写作 → 事件归组 → 统一公开读取层 → 多出口；api（Fastify）、worker（pg-boss）、web（React Router SSR）三进程，PostgreSQL 存储。LLM 流水线：每条资料独立双评分后抽取结构化事实，事件归组先用 bge-m3 向量召回候选，再由大模型判断报道关系。成本与调优：付费请求记回执、重试复用已付费结果，分钟/小时/天三级预算熔断；实测选定主力模型（约 1.6 秒/次），调整推理 token 上限消除约 25% 截断失败；双环境经 self-hosted runner 按版本发布。",
       footerLink: [
         {
           name: "访问网站",
@@ -184,9 +182,9 @@ const bigProjects = {
       ]
     },
     {
-      projectName: "SkillPack：企业 Agent Skill 注册与分发平台",
+      projectName: "SkillPack：企业级 Agent Skill 分发平台",
       projectDesc:
-        "核心开发者，2026.04。独立负责 Skill 静默升级：用到 Skill 时才检查版本并自动升级，检测到本地修改时跳过、不覆盖，升级记录可追溯回滚。实现 Claude Code / Cursor 客户端自举与按客户端过滤搜索，兼容 ClawHub 生态；修复 P0 级 SQL 注入、FTS 注入和 HTTPS 降级重定向问题。技术栈：Python、FastAPI、SQLite（FTS5）、Docker Compose、Nginx、pytest。"
+        "设计与开发，2026.04。公司内部 Agent 技能商店，为 Her、Cursor、Claude Code 等客户端提供 Skill 与 Workflow 的发布、审核、检索、安装与升级；FastAPI 实现，53 个接口、137 个测试文件。Git 化版本管理：版本存储从压缩包加自建版本表迁移到 Git bare 仓库，以 -pre 与正式 tag 区分待审版和正式版，迁移期双写兼容老客户端。发布治理与检索：比对新旧快照自动判定 SemVer，FTS5 检索加中文同义词扩展。客户端静默升级：懒检查加冷却期，auto / prompt / manual 三种策略，checksum 识别并备份本地改动，原子 rename 写入，任一阶段失败可回滚。"
     },
     {
       projectName: "FakeGps：免 root 的 Android 模拟定位工具",

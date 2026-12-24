@@ -48,6 +48,10 @@
   background-color: $google;
 }
 
+.blog i {
+  background-color: #176b75;
+}
+
 .twitter i {
   background-color: $twitter;
 }
@@ -69,6 +73,7 @@
 }
 
 /* Hover Transition */
+.blog i:hover,
 .twitter i:hover,
 .google i:hover,
 .gitlab i:hover,

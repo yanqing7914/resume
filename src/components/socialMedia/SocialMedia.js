@@ -32,6 +32,19 @@ export default function socialMedia() {
         </a>
       ) : null}
 
+      {socialMediaLinks.blog ? (
+        <a
+          href={socialMediaLinks.blog}
+          className="icon-button blog"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="个人博客"
+        >
+          <i className="fas fa-blog"></i>
+          <span></span>
+        </a>
+      ) : null}
+
       {socialMediaLinks.gmail ? (
         <a
           href={`mailto:${socialMediaLinks.gmail}`}
